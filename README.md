@@ -61,13 +61,6 @@ analysis/
     other_controls_cluster.py          culling trigger, hatchery vaccination, cohort-level culling
     economic_sensitivity.py            sale price and vaccination cost
 
-figures/
-    figure_style.py                    shared style
-    plot_*.py                          one script per figure
-
-slurm/
-    submit_*.sh                        job scripts
-    submit_all.sh                      runs the full set in order
 ```
 
 ## Data
