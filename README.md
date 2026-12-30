@@ -20,8 +20,7 @@ so vaccination schedules can be compared on annual farm profit.
 
 If you use this code, please cite the paper and the archived release:
 
-- Paper: *(DOI once published)*
-- Code: *(Zenodo DOI)*
+- Paper: *upcoming*
 
 ## Requirements
 
